@@ -1,0 +1,6 @@
+sel D1=20&D3=40+min Fact1+max Fact1+avg Fact2+count
+del D1=20&D3=40
+ins 1001,40,50,40,60,60,1,1,1
+sel D5=10|D1=30+grpD 1,0,0,0,0+count+avg Fact1+show 1,1,0,0,0,0,1,0,0
+del Id=69
+sel D5=10|D1=30+grpD 1,0,0,0,0+count+avg Fact2+show 1,1,0,0,0,0,1,0,0
